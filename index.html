@@ -423,32 +423,22 @@ footer{padding:10px 0 50px;display:flex;justify-content:space-between;gap:12px;f
 
       <article class="slide" data-name="CloudLaunch">
         <div class="shot">
-          <span class="badge grey"><i></i>Code &amp; write-up</span>
-          <div class="poster">
-<pre>Internet
-   │
-CloudFront ─► S3 static site
-
-VPC 10.0.0.0/16
- ├─ Public subnet   10.0.1.0/24
- ├─ App subnet      10.0.2.0/24
- └─ DB subnet       10.0.3.0/24
-IAM: least-privilege user + policy</pre>
-          </div>
+          <span class="badge"><i></i>Live · Project page</span>
+          <div class="frame"><iframe data-src="https://tobeumunna.github.io/tobe-cloudlaunch-aws-infrastructure/" title="CloudLaunch preview" loading="lazy" tabindex="-1"></iframe><a class="cover" href="https://tobeumunna.github.io/tobe-cloudlaunch-aws-infrastructure/" aria-label="Open CloudLaunch"></a></div>
         </div>
         <div class="info">
           <div class="cat"><span>Cloud infrastructure</span><span class="mono">2025</span></div>
           <h3>CloudLaunch on AWS</h3>
-          <p>Secure static website hosting and a segmented network, built following AWS good practice.</p>
+          <p>A static website on S3 and a three-tier VPC, locked down with least-privilege IAM. Built and tested on AWS, then torn down so it costs nothing.</p>
           <ul>
-            <li>S3 static site with CloudFront in front.</li>
-            <li>VPC split into public, application and database subnets.</li>
-            <li>IAM user and policies scoped to least privilege.</li>
+            <li>S3 site behind CloudFront, plus private and list-only buckets with an explicit deny on every delete.</li>
+            <li>VPC split into public, application and database subnets (10.0.3.0/28), each with its own route table and security group.</li>
+            <li>IAM policies written by hand and checked from the AWS CLI, including the calls meant to fail.</li>
           </ul>
-          <div class="stack">AWS S3 · CloudFront · IAM · VPC</div>
+          <div class="stack">AWS S3 · CloudFront · IAM · VPC · AWS CLI</div>
           <div class="foot">
             <span class="fit">Data engineer · Technical roles</span>
-            <span class="links"><a href="https://github.com/tobeumunna/tobe-cloudlaunch-aws-infrastructure">Code &amp; write-up ↗</a></span>
+            <span class="links"><a href="https://tobeumunna.github.io/tobe-cloudlaunch-aws-infrastructure/">Visit site ↗</a><a href="https://github.com/tobeumunna/tobe-cloudlaunch-aws-infrastructure">Code</a></span>
           </div>
         </div>
       </article>
